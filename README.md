@@ -1,6 +1,6 @@
 # Laboratório de comparação YOLO para uso de capacete
 
-Repositório do experimento que compara YOLOv8n e YOLO11n sob parâmetros e equipamento controlados. Inclui o protocolo principal de quatro classes, um preparo reprodutível do conjunto HELMET publicado no OSF e o registro do piloto EdgeVision. Dados brutos, imagens preparadas, pesos e execuções ficam fora do Git.
+Repositório do experimento que compara YOLOv8n e YOLO11n sob parâmetros e equipamentos controlados. Inclui o protocolo principal de quatro classes, um preparo reprodutível do conjunto HELMET publicado no OSF e o registro do piloto EdgeVision. Dados brutos, imagens preparadas, pesos e execuções ficam fora do Git.
 
 ## Trilhas experimentais
 
